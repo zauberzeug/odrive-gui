@@ -19,6 +19,7 @@ dependencies = [
     "pillow>=13.0.0",        # https://github.com/zauberzeug/odrive-gui/security/dependabot/104, for matplotlib
     "setuptools>=84.1.0",    # https://github.com/zauberzeug/odrive-gui/security/dependabot/102, for odrive
     "certifi>=2026.10.19",   # https://github.com/zauberzeug/odrive-gui/security/dependabot/62, for nicegui and httpx
+    "lxml-html-clean>=0.4.7", # https://github.com/zauberzeug/odrive-gui/security/dependabot/106, for nicegui
 ]
 
 [project.urls]

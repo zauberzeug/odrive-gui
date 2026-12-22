@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11" # Python 3.10 is end-of-life
 license = { text = "MIT" }
 dependencies = [
-    "nicegui>=3.0",
+    "nicegui>=4.2",
     # <0.6.10: odrive 0.6.10+ dropped the fibre-based API this GUI is built on — not only
     # `odrive.pyfibre` (src/controls.py) but also `odrive.start_discovery` / `connected_devices` /
     # `connected_devices_changed` (src/main.py's discovery loop), so avoiding the pyfibre import alone
@@ -18,8 +18,7 @@ dependencies = [
     "multidict>=6.9.1",      # https://github.com/zauberzeug/odrive-gui/security/dependabot/58, for aiohttp and yarl
     "pillow>=13.0.0",        # https://github.com/zauberzeug/odrive-gui/security/dependabot/104, for matplotlib
     "setuptools>=84.1.0",    # https://github.com/zauberzeug/odrive-gui/security/dependabot/102, for odrive
-    "certifi>=2026.10.19",   # https://github.com/zauberzeug/odrive-gui/security/dependabot/62, for nicegui and httpx
-    "lxml-html-clean>=0.4.7", # https://github.com/zauberzeug/odrive-gui/security/dependabot/106, for nicegui
+    "docutils>=0.23.1",      # https://github.com/zauberzeug/odrive-gui/security/dependabot/108, for nicegui
 ]
 
 [project.urls]
